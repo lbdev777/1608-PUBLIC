@@ -1,11 +1,9 @@
 # 1608 — site public
 
-Ce dépôt public contient uniquement la page d'attente de la marque **1608 / MILLE-SIX-CENT-HUIT**.
+Boutique en ligne de la marque **1608 / MILLE-SIX-CENT-HUIT** : <https://1608qc.com>
 
-**Aucun catalogue, aucune donnée client, aucun paiement ni code de développement privé dans ce dépôt.**
+Ce dépôt contient uniquement les fichiers statiques publiés (pages, images, styles, scripts du navigateur). Il ne contient **aucun secret, aucune clé, aucune donnée client** : les commandes sont reçues par un service distinct, protégé et non publié ici.
 
-La page est statique et ne comporte aucun formulaire ou script de paiement.
+Le HTML, le CSS et le JavaScript d'un site public demeurent naturellement consultables par ses visiteurs.
 
-Pour publier le site : activer GitHub Pages via Settings → Pages → Deploy from a branch → main / (root). Le domaine 1608qc.com ne doit être rattaché ici qu'après détachement de l'ancien dépôt.
-
-Le HTML et le CSS d'un site public demeurent naturellement consultables par ses visiteurs.
+Publication : GitHub Pages, branche `main`, dossier racine. Le fichier `CNAME` rattache le domaine 1608qc.com.
